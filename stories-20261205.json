@@ -1,0 +1,81 @@
+{
+  "date_display": "SATURDAY, 5 DECEMBER 2026",
+  "edition_line": "THE DAY'S TOP STORIES · 7 STORIES · 6 REGIONS",
+  "compiled": "Headlines paraphrased · Compiled 6 December 2026",
+  "footer_sources": "SOURCES: BITKAN · CCTV · XINHUA · REUTERS · CENTCOM · AFRICA CDC · CNSA · BLS",
+  "lead": {
+    "category": "MARKETS",
+    "region": "GLOBAL",
+    "source": "BITKAN · COINGLASS",
+    "headline": "Bitcoin plunges to $41,541 in flash crash",
+    "summary": "Bitcoin fell to its lowest since January 2024 early Saturday as quantum-security fears, ETF outflows and a weak US jobs report triggered forced selling.",
+    "stat": {
+      "big": "$41,541",
+      "caption": "Dec 5 low · lowest since Jan 2024",
+      "footnote": "Over $3.7B liquidated in 24h"
+    },
+    "chart": {
+      "title": "BITCOIN, $ THOUSANDS",
+      "bars": [
+        ["Dec 3 high", 59.6],
+        ["Dec 4", 50.0],
+        ["Dec 5 low", 41.5]
+      ]
+    }
+  },
+  "stories": [
+    {
+      "category": "DISASTER",
+      "region": "ASIA",
+      "source": "CCTV · XINHUA",
+      "headline": "Tunnel fire in Fujian kills 26 trapped motorists",
+      "summary": "A truck tyre fire filled the Jikeng tunnel with smoke; most victims were bus passengers."
+    },
+    {
+      "category": "DEFENCE",
+      "region": "MIDDLE EAST",
+      "source": "CENTCOM · AL JAZEERA",
+      "headline": "Iran blames friendly fire for downed US F-16",
+      "summary": "The pilot ejected near Oman, was rescued by a drone boat and is in good condition."
+    },
+    {
+      "category": "SECURITY",
+      "region": "SOUTH ASIA",
+      "source": "REUTERS · AL JAZEERA",
+      "headline": "Mine hostage siege ends with 8 captives killed",
+      "summary": "BLF fighters seized about 30 at Barrick's Reko Diq camp; forces evacuated over 950 people."
+    },
+    {
+      "category": "WAR",
+      "region": "EUROPE",
+      "source": "REUTERS",
+      "headline": "Russian strikes hit Kyiv and Kaniv dam",
+      "summary": "Kyiv says 123 drones and 25 cruise missiles came in overnight; deaths were reported in the capital region."
+    },
+    {
+      "category": "HEALTH",
+      "region": "AFRICA",
+      "source": "AFRICA CDC · XINHUA",
+      "headline": "Ebola cases pass 12,500 as deaths reach 6,166",
+      "summary": "Nigeria and Kenya near Ebola-free status; DR Congo still reports active transmission."
+    },
+    {
+      "category": "SCIENCE",
+      "region": "ASIA",
+      "source": "CNSA · SPACENEWS",
+      "headline": "China samples an asteroid for the first time",
+      "summary": "Tianwen-2 touched quasi-moon Kamoalewa at 11:59 Beijing time \u2014 China is the third country to sample an asteroid."
+    }
+  ],
+  "markets": {
+    "label": "MARKETS — FRI CLOSE · BTC SAT",
+    "items": [
+      {"name": "S&P 500", "value": "7,297", "change": "-1.47%"},
+      {"name": "NASDAQ", "value": "24,187", "change": "-2.37%"},
+      {"name": "DOW", "value": "50,761", "change": "-0.77%"},
+      {"name": "BITCOIN", "value": "44,000", "change": "-16.8%"},
+      {"name": "GOLD", "value": "3,817", "change": "+1.22%"},
+      {"name": "WTI OIL", "value": "83.15", "change": "-1.43%"}
+    ]
+  }
+}
