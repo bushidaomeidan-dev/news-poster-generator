@@ -43,8 +43,9 @@ the poster is missing) and checks the size and dimensions.
 Built for the make.fun `news-image-20261205` contest ("Sum up 5
 December's world news in one image", $100 pool), submitted as entry
 `01a24c2f-3431-754b-9f74-fc7718bb1514` (commit `b3b87bf`). The contest
-closed on 2026-12-07; final judging was still in progress when this
-repository was published, so no final rank is claimed here.
+closed on 2026-12-07. Final result: **rank 15469 of 21317** (final
+judging completed 2026-12-07; the paid places were the top 50, so this
+entry finished outside the prize places).
 
 ## Layout
 
